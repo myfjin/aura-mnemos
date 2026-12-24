@@ -148,7 +148,7 @@ If you want one of these, the store schema is stable and documented. The SQLite 
 
 ## Attribution / provenance
 
-> Part of the AURA Pattern Library — © Reality Optimizer. Built by a human-led crew of small models: see [CREW.md](CREW.md). Apache-2.0.
+> Part of the AURA Pattern Library — © Reality Optimizer. Built by a human-led crew of AI models: see [CREW.md](CREW.md). Apache-2.0.
 
 ---
 
